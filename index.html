@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alminium Fort（アルミニウム砦）— スマートフォンアプリ開発</title>
+<meta name="description" content="Alminium Fort（アルミニウム砦）は、iOS / Android 向けのスマートフォンアプリを開発する個人事業の開発スタジオです。">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#111418; --muted:#6b7280; --card:#f5f6f8;
+    --accent:#007aff; --border:#e5e7eb;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#000000; --fg:#f5f6f8; --muted:#9aa0a6; --card:#1c1c1e;
+           --accent:#0a84ff; --border:#2a2a2c; }
+  }
+  *{ box-sizing:border-box; }
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Hiragino Sans","Noto Sans JP",Roboto,Arial,sans-serif;
+    line-height:1.7; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{ max-width:760px; margin:0 auto; padding:0 20px; }
+  header{ text-align:center; padding:64px 20px 40px; }
+  header img{ width:96px; height:96px; border-radius:22px; box-shadow:0 6px 24px rgba(0,0,0,.18); }
+  header h1{ font-size:28px; margin:18px 0 4px; letter-spacing:.2px; }
+  header .ja{ color:var(--muted); font-size:15px; margin:0; }
+  header .tag{ color:var(--muted); font-size:15px; margin-top:14px; }
+  section{ padding:28px 0; border-top:1px solid var(--border); }
+  h2{ font-size:18px; margin:0 0 14px; }
+  p{ margin:0 0 12px; }
+  .muted{ color:var(--muted); }
+  .app{
+    display:flex; gap:16px; align-items:center; background:var(--card);
+    border-radius:14px; padding:16px; text-decoration:none; color:inherit;
+    border:1px solid var(--border);
+  }
+  .app img{ width:60px; height:60px; border-radius:14px; flex:0 0 auto; }
+  .app .t{ font-size:16px; font-weight:600; margin:0 0 2px; }
+  .app .d{ font-size:13px; color:var(--muted); margin:0; }
+  .app .badge{ font-size:12px; color:var(--accent); margin-top:6px; display:inline-block; }
+  .links a{ color:var(--accent); text-decoration:none; }
+  .links li{ margin-bottom:8px; }
+  ul{ padding-left:1.2em; margin:0; }
+  footer{ text-align:center; color:var(--muted); font-size:13px; padding:36px 20px 56px; border-top:1px solid var(--border); }
+  a{ color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="tsumkanbai_icon.png" alt="App icon">
+    <h1>Alminium Fort</h1>
+    <p class="ja">アルミニウム砦</p>
+    <p class="tag">iOS / Android 向けスマートフォンアプリの個人開発スタジオ</p>
+  </header>
+
+  <section>
+    <h2>About</h2>
+    <p>Alminium Fort（アルミニウム砦）は、便利系・ゲーム系のスマートフォンアプリを企画・開発する個人事業の開発スタジオです。小さく実用的なツールを中心に、iOS と Android 向けにアプリを提供しています。</p>
+  </section>
+
+  <section>
+    <h2>Apps</h2>
+    <a class="app" href="https://apps.apple.com/jp/app/id6781734182" target="_blank" rel="noopener">
+      <img src="tsumkanbai_icon.png" alt="ツムツム計算機">
+      <div>
+        <p class="t">ツムツム プレミアムBOX完売 コイン計算機</p>
+        <p class="d">全常駐ツムをスキルマにするのに必要なコインを計算するユーティリティ。</p>
+        <span class="badge">iOS：App Store で配信中 ／ Android：近日公開</span>
+      </div>
+    </a>
+  </section>
+
+  <section class="links">
+    <h2>ポリシー・サポート</h2>
+    <ul>
+      <li><a href="https://gist.github.com/sugihiro0824/ac31ef2ce201a722ccfc74767f0159c1" target="_blank" rel="noopener">プライバシーポリシー</a></li>
+      <li><a href="https://gist.github.com/sugihiro0824/8534158e96e7fe191c8ea1fcd92f7ce2" target="_blank" rel="noopener">サポート / よくある質問</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>お問い合わせ：<a href="mailto:alminiumfort@gmail.com">alminiumfort@gmail.com</a></p>
+    <p class="muted">※ 本サイトに掲載するアプリ名・キャラクター名等は各権利者の商標・著作物です。本スタジオは権利者とは関係のない非公式のユーティリティを提供しています。</p>
+  </section>
+
+  <footer>
+    © 2026 Alminium Fort（アルミニウム砦）
+  </footer>
+
+</div>
+</body>
+</html>
